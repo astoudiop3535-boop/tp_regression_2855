@@ -21,4 +21,4 @@ Fichier `loyers_dakar.csv` (5 000 annonces, données synthétiques). Échantillo
 1. Ouvrir `tp_regression_2855.ipynb`.
 2. Exécuter toutes les cellules dans l'ordre (*Restart & Run All*).
 
-Outils : Python 3, pandas, numpy, matplotlib, scipy, scikit-learn.
+Outils : pandas 3.1.0, numpy 2.5.4, scikit-learn 1.9.1, matplotlib, scipy, ipython .
